@@ -11,4 +11,4 @@ halo gais! kembali lagi dengan mimin,kali inni mimin mau bagiin tutorial tentang
 ![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/Screenshot_5.png)
 
 dan hasilnya akan seperti ini
-![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/Screenshot_48.png)
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/g.png)
