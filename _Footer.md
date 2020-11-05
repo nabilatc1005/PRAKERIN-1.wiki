@@ -3,6 +3,6 @@ cara membuat akun github
 ![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/Screenshot_1.png)
 
 2. Masukkan username,email dan password yang ingin digunakan untuk membuat akun
-https://github.com/nabilatc1005/PRAKERIN-1/blob/main/Screenshot_2.png
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/Screenshot_2.png)
 
 3. 
