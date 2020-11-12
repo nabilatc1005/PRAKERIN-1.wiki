@@ -14,5 +14,5 @@ assalamualaikum gais! kali ini kita bakal mengubah mode file atau folder dengan 
 5. sekarang kita cek menggunakan user yang lain menggunakan folder  humas dengan perintah _**su nama user**_
 ![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/su.png)
 
-6. bisa kita lihat bahwa file ini tidak bisa di edit karena sudah kita ubah modenya
+6. bisa kita lihat bahwa file ini tidak bisa di edit karena sudah kita ubah modenya dan dibawah ini terdapat tulisan permission denied yang berarti tidak dizinkan untuk membuka file tsb
 ![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/su1.png)
