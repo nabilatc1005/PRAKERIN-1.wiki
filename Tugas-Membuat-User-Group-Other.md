@@ -35,4 +35,14 @@ divisi Teach_Lead_databese
 11. bisa dilihat bahwa ada tulisan unwritable yang artinya tidak bisa dimenulis
 ![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/user%20grup%20other/Screenshot_8.png)
 
- 
+
+2. tentukan subnet untuk 120 orang!
+
+IP Address     : 192.168.43.1/25
+Rumus          : 2^6(32-25)= 2^7=128
+Broadcast      : 192.168.43.126
+Network        : 192.168.43.0
+Host Min       : 192.168.43.1
+Host Max       : 192.168.43.126
+Range IP Valid : 192.168.43.1-192.168.43.126
+Subnetmask     : 255.255.255.128
