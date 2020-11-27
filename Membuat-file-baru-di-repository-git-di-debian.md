@@ -40,4 +40,15 @@ langkah langkah:
 9. masukkan perintah _**git reemote -v**_ untuk melihat repository yang sedang kita konfigurasi
 
 
-10. gunakan perintah _**git commit -m "massage**_
+10. gunakan perintah _**git commit -m "massage**_ untuk memberi perubahan di head
+
+
+11. masukkan perintah _**git push origin master**_ untuk mengirimkan perubahan ke master
+- masukkan username 
+- masukkan password
+
+
+12. untuk menampilkan daftar perubahan pada master gunakan perintah _**git log**_
+
+
+13. kemudian buka github master dan cek pada bgian code>branch
