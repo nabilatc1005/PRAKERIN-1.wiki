@@ -13,42 +13,36 @@ Git adalah perangkat lunak pengendali versi atau proyek manajemen kode perangkat
 -Dukungan untuk Windows terbatas dibandingkan Linux
 
 langkah langkah:
-1. buatlah folder baru dengan menggunakan perintah _**mkdir nama folder**_
+1. buatlah folder baru dengan menggunakan perintah _**mkdir nama folder** lalu masuk ke folder tsb dengan perintah _**cd nama folder**_ 
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/git%20linux123/Screenshot_6.png)
 
+2. buatlah sebuah file menggunakan perintah _**touch nama file.txt**_ dan untuk memasukkan sebuah tulisan,gunakan perintah _**echo "tulisan" >> namafile.txt
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/git%20linux123/Screenshot_7.png)
 
-2. lalu masuk ke folder tsb dengan perintah _**cd nama folder**_ 
+3. untuk membuat git baru gunakan peritah _**git init .**_
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/git%20linux123/Screenshot_8.png)
 
+4. untuk menambahkan file kedalam index gunakan perintah _**git add .**_
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/git%20linux123/Screenshot_9.png)
 
-3. buatlah sebuah file menggunakan perintah _**touch nama file.txt**_
+5. kita masukkan user email dan user name kita. untuk user email perintahnya _**git config --global user.email "example@gmail.com"**_ dan untuk username adalah _**git config --global user.name "example"**_ 
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/git%20linux123/Screenshot_10.png)
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/git%20linux123/Screenshot_11.png)
 
+6. agar bisa menghubungkan serverdengan repository lokal gunakan perintah _**git add remote origin**_
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/git%20linux123/Screenshot_12.png)
 
-4. untuk memasukkan sebuah tulisan,gunakan perintah _**echo "tulisan" >> namafile.txt
+7. masukkan perintah _**git reemote -v**_ untuk melihat repository yang sedang kita konfigurasi
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/git%20linux123/Screenshot_13.png)
 
+8. gunakan perintah _**git commit -m "massage**_ untuk memberi perubahan di head
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/git%20linux123/Screenshot_14.png)
 
-5. untuk membuat git baru gunakan peritah _**git init .**_
-
-
-6. untuk menambahkan file kedalam index gunakan perintah _**git add .**_
-
-
-7. kita masukkan user email dan user name kita. untuk user email perintahnya _**git config --global user.email "example@gmail.com"**_ dan untuk username adalah _**git config --global user.name "example"**_ 
-
-
-8. agar bisa menghubungkan serverdengan repository lokal gunakan perintah _**git add remote origin**_
-
-
-9. masukkan perintah _**git reemote -v**_ untuk melihat repository yang sedang kita konfigurasi
-
-
-10. gunakan perintah _**git commit -m "massage**_ untuk memberi perubahan di head
-
-
-11. masukkan perintah _**git push origin master**_ untuk mengirimkan perubahan ke master
+9. masukkan perintah _**git push origin master**_ untuk mengirimkan perubahan ke master
 - masukkan username 
 - masukkan password
 
+10. untuk menampilkan daftar perubahan pada master gunakan perintah _**git log**_
 
-12. untuk menampilkan daftar perubahan pada master gunakan perintah _**git log**_
-
-
-13. kemudian buka github master dan cek pada bgian code>branch
+11. kemudian buka github master dan cek pada bgian code>branch
+karena saya eror jadi saya hanya smpai step 8:)
