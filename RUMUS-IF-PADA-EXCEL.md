@@ -31,4 +31,4 @@ Soal logika :
 * Jika rata - rata nilai siswa kurang dari 58, maka keterangan predikat E.
 ![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/if/Screenshot_22.png)
  hasilnya
-![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/if/Screenshot_19.png)
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/if/Screenshot_23.png)
