@@ -25,9 +25,27 @@ contoh penggunaan formula  Vlookup dan Hlookup
 Bentuk penulisan fungsi nya sama dengan yang dijelaskan sebelumnya, yaitu `=VLOOKUP(lookup_value,table_array,col_index_num)`.
 
 untuk cara menghitungnya lihat pada gambar dibawah ini:
-https://github.com/nabilatc1005/PRAKERIN-1/blob/main/v_hlookup/Screenshot_1.png
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/v_hlookup/Screenshot_1.png)
 caranya:
 kita masukan formula =VLOOKUP( pada cell D5, lalu klik pada cell B5. kemudian drag dari cell B14 hingga Cell E16 dan setelah itu tambahkan tutup kurung lalu enter. untuk cell lainnya pada bagian gaji pokok bisa kita drag dari cell D5 hingga D9.
 
 2. menghitung tunjangan
-untuk menghitung tunjangan gunakan formula =VLOOKUP( pada cell E5
+untuk menghitung tunjangan gunakan formula =VLOOKUP( pada cell E5,lalu klikk pada cell B5. kemudian drag dari cell B14 hingga Cell E16 dan setelah itu tambahkan tutup kurung lalu enter. 
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/v_hlookup/Screenshot_2.png)
+
+3. menghitung Transportasi
+untuk menghitung transportasi gunakan formula =VLOOKUP( pada cell F5,lalu klikk pada cell B5. kemudian drag dari cell B14 hingga Cell E16 dan setelah itu tambahkan tutup kurung lalu enter. 
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/v_hlookup/Screenshot_3.png)
+
+4. menghitung total gaji
+untuk menghitung total gaji gunakan formula `=SUM(D5:F5)`
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/v_hlookup/Screenshot_4.png)
+
+5. menghitung pajak 
+untuk menghitung pajak gunakan formula =HLOOKUP( pada cell H5,lalu klikk pada cell B5. kemudian drag dari cell G13 hingga Cell H14 dan setelah itu tambahkan tutup kurung lalu enter. jangan lupa kalikan dengan gaji pokok atau cell D5
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/v_hlookup/Screenshot_5.png)
+
+6. Menghitung gaji bersih
+untuk menghitung gaji bersih gunakan formula `=SUM(G5-H5)` 
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/v_hlookup/Screenshot_5.png)
+
