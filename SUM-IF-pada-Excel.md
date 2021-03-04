@@ -8,7 +8,7 @@ Merupakan kriteria yang akan diterapkan pada argumen Range. Kriteria ini akan me
 * Sum_range
 Argumen ini bersifat opsional. Jika range data yang akan dijumlahkan berbeda dengan range data dimana kriteria diterapkan maka range data yang akan dijumhlakan tersebut ditulis pada bagian ini. Jika arugumen ini diisi maka range data inilah yang akan dijumlahkan. Jika argumen sum_range ini dihilangkan atau tidak diisi, Excel akan menjumlahkan sel yang ditentukan di argumen range (sel yang sama di mana kriteria diterapkan)
 
-![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/sumif/Screenshot_1.png])
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/sumif/Screenshot_1.png)
 
 * =SUMIF(K2:K8;100) Rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai 100 pada range K2:K8.
 
