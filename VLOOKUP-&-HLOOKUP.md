@@ -2,4 +2,5 @@ Vlookup dan Hlookup merupakan bagian dari fungsi Lookup. Lookup digunakan untuk 
 
 Vlookup digunakan untuk mencari nilai dalam bentuk vertikal, sesuai dengan awalan huruf V yang merupakan singkatan dari Vertikal/tegak Lurus. Sedangkan Hlookup yang berawal Huruf H digunakan untuk mencari nilai dalam bentuk baris /horizontal.
 
-# 
+#Pembahasan Vlookup
+Penggunan istilah vertikal pada VLOOKUP digunakan untuk merujuk pada bentuk tabel referensi yang digunakan, dimana judul kolomnya terletak dibagian atas dan data-datanya tersusun ke bawah secara vertikal.
