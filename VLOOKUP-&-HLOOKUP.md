@@ -18,3 +18,16 @@ Penjelasan dari fungsi VLOOKUP diatas
 * Nomor_kolom: merupakan nomor urut kolom untuk pembacaan tabel referensi, dimulai dari kolom paling kiri. Dimulai dengan index ke satu atau nomor 1 , dan seterusnya.
 * Tipe data: untuk tipe data ada 2 Jenis, yaitu: True  digunakan jika nilai datanya tidak pasti atau berada range tertentu dan tipe data False digunakan jika nilai datanya itu pasti.
 Tipe data TRUE, bisa juga digantikan dengan angka 1, Sedangkan angka 0 untuk tipe data FALSE. Bila penulisan tipe_data ini tidak anda gunakan/hilangkan. Maka otomatis fungsi Vlookup yang anda gunakan mengacu pada tipe Data True.
+
+contoh penggunaan formula  Vlookup dan Hlookup
+
+1. menghitung gaji pokok
+Bentuk penulisan fungsi nya sama dengan yang dijelaskan sebelumnya, yaitu `=VLOOKUP(lookup_value,table_array,col_index_num)`.
+
+untuk cara menghitungnya lihat pada gambar dibawah ini:
+https://github.com/nabilatc1005/PRAKERIN-1/blob/main/v_hlookup/Screenshot_1.png
+caranya:
+kita masukan formula =VLOOKUP( pada cell D5, lalu klik pada cell B5. kemudian drag dari cell B14 hingga Cell E16 dan setelah itu tambahkan tutup kurung lalu enter. untuk cell lainnya pada bagian gaji pokok bisa kita drag dari cell D5 hingga D9.
+
+2. menghitung tunjangan
+untuk menghitung tunjangan gunakan formula =VLOOKUP( pada cell E5
