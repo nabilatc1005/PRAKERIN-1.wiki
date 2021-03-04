@@ -47,5 +47,10 @@ untuk menghitung pajak gunakan formula =HLOOKUP( pada cell H5,lalu klikk pada ce
 
 6. Menghitung gaji bersih
 untuk menghitung gaji bersih gunakan formula `=SUM(G5-H5)` 
-![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/v_hlookup/Screenshot_5.png)
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/v_hlookup/Screenshot_6.png)
 
+# membuat chart
+1. select dari cell B3 hingga I10
+2. cari pada tools insert,kemudian pilih recomended charts
+3. jika sudah,inilah hasilnya
+![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/v_hlookup/Screenshot_10.png)
