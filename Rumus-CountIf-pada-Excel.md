@@ -7,7 +7,6 @@ Fungsi COUNTIF adalah Fungsi Excel yang digunakan untuk mencacah/menghitung juml
 
 CONTOH:
 ![](https://github.com/nabilatc1005/PRAKERIN-1/blob/main/diskon/Screenshot_28.png)
-
 `=COUNTIF(C2:C8;80) Rumus tersebut digunakan untuk menghitung jumlah cell pada range C2:C8 yang isinya bernilai 80.`
 
 `=COUNTIF(C2:C8;">80") >Rumus tersebut digunakan untuk menghitung jumlah cell pada range C2:C8 yang isinya bernilai lebih dari 80.`
