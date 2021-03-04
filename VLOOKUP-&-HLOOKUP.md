@@ -1,3 +1,5 @@
-assalamualaikum! 
-kali ini saya akan bahas mengenai HLOOKUP dan VLOOKUP 
-Fungsi Hlookup adalah fungsi yang digunakan untuk mengambil suatu nilai dari tabel lain yang akan dijadikan referensi dengan membaca data secara horisontal. Hlookup juga disebut horisontal lookup karena pembacaan tabel array secara horisontal,
+Vlookup dan Hlookup merupakan bagian dari fungsi Lookup. Lookup digunakan untuk mencari nilai pada baris atau kolom Tertentu.
+
+Vlookup digunakan untuk mencari nilai dalam bentuk vertikal, sesuai dengan awalan huruf V yang merupakan singkatan dari Vertikal/tegak Lurus. Sedangkan Hlookup yang berawal Huruf H digunakan untuk mencari nilai dalam bentuk baris /horizontal.
+
+# 
